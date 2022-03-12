@@ -17,7 +17,9 @@
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
 │   │       ├── LICENSE
-│   │       └── README.md
+│   │       ├── README.md
+│   │       ├── libraries-createstructure-Class-UML.svg
+│   │       └── libraries-createstructure.drawio
 │   └── local-libraries
 │       ├── getTemplate.hpp
 │       ├── getUploadURL.hpp
@@ -33,5 +35,5 @@
     ├── core-createstructure-Class-UML.svg
     └── core-createstructure.drawio
 
-6 directories, 24 files
+6 directories, 26 files
 ```

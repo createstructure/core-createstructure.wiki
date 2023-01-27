@@ -3,6 +3,7 @@
 ```
 ../repo
 ├── Dockerfile
+├── Makefile
 ├── bin # source code
 │   ├── core.cpp
 │   ├── global-libraries
@@ -21,13 +22,27 @@
 │   │       ├── libraries-createstructure-Class-UML.svg
 │   │       └── libraries-createstructure.drawio
 │   └── local-libraries
+│       ├── getTemplate.cpp
 │       ├── getTemplate.hpp
+│       ├── getTemplate.o
+│       ├── getUploadURL.cpp
 │       ├── getUploadURL.hpp
+│       ├── getUploadURL.o
+│       ├── inputCheck.cpp
 │       ├── inputCheck.hpp
+│       ├── inputCheck.o
+│       ├── priority.cpp
 │       ├── priority.hpp
+│       ├── priority.o
+│       ├── repo.cpp
 │       ├── repo.hpp
+│       ├── repo.o
+│       ├── repoInfoCheck.cpp
 │       ├── repoInfoCheck.hpp
-│       └── workload.hpp
+│       ├── repoInfoCheck.o
+│       ├── workload.cpp
+│       ├── workload.hpp
+│       └── workload.o
 └── docs # documentation
     ├── CHANGELOG.md
     ├── LICENSE
@@ -35,5 +50,5 @@
     ├── core-createstructure-Class-UML.svg
     └── core-createstructure.drawio
 
-6 directories, 26 files
+6 directories, 41 files
 ```

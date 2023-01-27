@@ -31,25 +31,18 @@
 │   └── local-libraries
 │       ├── getTemplate.cpp
 │       ├── getTemplate.hpp
-│       ├── getTemplate.o
 │       ├── getUploadURL.cpp
 │       ├── getUploadURL.hpp
-│       ├── getUploadURL.o
 │       ├── inputCheck.cpp
 │       ├── inputCheck.hpp
-│       ├── inputCheck.o
 │       ├── priority.cpp
 │       ├── priority.hpp
-│       ├── priority.o
 │       ├── repo.cpp
 │       ├── repo.hpp
-│       ├── repo.o
 │       ├── repoInfoCheck.cpp
 │       ├── repoInfoCheck.hpp
-│       ├── repoInfoCheck.o
 │       ├── workload.cpp
-│       ├── workload.hpp
-│       └── workload.o
+│       └── workload.hpp
 └── docs # documentation
     ├── CHANGELOG.md
     ├── LICENSE
@@ -57,5 +50,5 @@
     ├── core-createstructure-Class-UML.svg
     └── core-createstructure.drawio
 
-6 directories, 48 files
+6 directories, 41 files
 ```

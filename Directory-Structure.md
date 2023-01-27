@@ -7,13 +7,20 @@
 ├── bin # source code
 │   ├── core.cpp
 │   ├── global-libraries
+│   │   ├── Makefile
 │   │   ├── bin # source code
+│   │   │   ├── cryptation.cpp
 │   │   │   ├── cryptation.hpp
+│   │   │   ├── emoji.cpp
 │   │   │   ├── emoji.hpp
+│   │   │   ├── inputs.cpp
 │   │   │   ├── inputs.hpp
 │   │   │   ├── json.hpp
+│   │   │   ├── positive.cpp
 │   │   │   ├── positive.hpp
+│   │   │   ├── rest.cpp
 │   │   │   ├── rest.hpp
+│   │   │   ├── sleep.cpp
 │   │   │   └── sleep.hpp
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
@@ -50,5 +57,5 @@
     ├── core-createstructure-Class-UML.svg
     └── core-createstructure.drawio
 
-6 directories, 41 files
+6 directories, 48 files
 ```
